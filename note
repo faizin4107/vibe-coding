@@ -1,0 +1,34 @@
+Lakukan planning
+
+gunakan model yang mahal untuk membuat planning, jika untuk implementasi gunakan model yang murah
+
+contoh untuk test
+Buatkan github issue, isinya hanya Hello World. Gunakan Github CLI di komputer saya untuk membuat Github issuenya
+
+buat planning
+Buatkan issue.md, berisi planning untuk membuat ini:
+
+Buat project baru di folder ini
+
+Menggunakan Bun
+
+dan gunakan dependency :
+
+- ElysiaJS
+- Drizzle
+- mySQL
+
+Jangan terlalu low level atau detail
+
+Cukup instruksikan secara high level
+
+Nanti dokumen planning nya akan digunakan oleh Programmer atau model lebih murah untuk diimplementasikan
+
+next:
+submit @issue.md sebagai github issue baru
+
+next:
+kerjakan github issue https://github.com/faizin4107/vibe-coding/issues/2
+
+next:
+buatkan pull request ke branch main di github atas perubahan ini
